@@ -1,0 +1,1 @@
+def register(x): return [{"supplier":v,"status":"candidate"} for v in x]

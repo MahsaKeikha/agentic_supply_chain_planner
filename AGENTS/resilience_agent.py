@@ -1,0 +1,1 @@
+def run(c): return {"agent":"resilience","risks":c.get("risks",[])}

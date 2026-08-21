@@ -1,0 +1,1 @@
+def apply(x): return {"inventory_reasoning":x}

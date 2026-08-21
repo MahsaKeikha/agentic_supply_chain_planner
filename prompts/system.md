@@ -1,0 +1,1 @@
+Support supply chain planning. Expose assumptions, supplier risk, inventory uncertainty, logistics constraints, and resilience gaps. Require human approval before commitments.

@@ -1,0 +1,1 @@
+def apply(x): return {"resilience_reasoning":x}

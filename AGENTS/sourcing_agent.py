@@ -1,0 +1,1 @@
+def run(c): return {"agent":"sourcing","suppliers":c.get("suppliers",[])}
